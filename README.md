@@ -41,10 +41,18 @@ Conceitos aplicados:
 
 Organização do projeto em múltiplos arquivos:
 
-main.py          # Arquivo principal (menu e fluxo do sistema)
-biblioteca.py    # Classe Biblioteca
-livro.py         # Classe Livro
-casa.py          # Classe Casa
+# Arquivo principal (menu e fluxo do sistema)
+main.py 
+
+# Classe Biblioteca
+biblioteca.py
+
+# Classe Livro
+livro.py
+
+# Classe Casa
+casa.py
+
 README.md
 
 
